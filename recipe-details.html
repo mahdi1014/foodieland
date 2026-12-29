@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Health Japanese Fried Rice | Foodieland</title>
+  <meta name="description" content="Ingredients, nutrition and step by step directions for Japanese fried rice.">
+
+  <!-- Fonts used in the design -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;family=Lobster&display=swap">
+
+  <!-- Bootstrap first, then our own styles -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="assets/icons/logo.svg" alt="Foodieland" width="110" height="30"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="recipe-details.html">Recipes</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">About us</a></li>
+          </ul>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt=""></a></li>
+            <li><a href="https://twitter.com/" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt=""></a></li>
+            <li><a href="https://www.instagram.com/" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt=""></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Recipe header ===== -->
+    <section class="page-top container">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-4 mb-5 pb-lg-3">
+        <div>
+          <h1 class="title-xl">Health Japanese Fried Rice</h1>
+          <div class="recipe-facts">
+            <div class="author">
+              <img class="avatar" src="assets/images/author-john.jpg" alt="">
+              <div><strong>John Smith</strong><time datetime="2022-03-15">15 March 2022</time></div>
+            </div>
+            <div class="fact"><img src="assets/icons/timer.svg" alt=""><div><strong>Prep time</strong>15 Minutes</div></div>
+            <div class="fact"><img src="assets/icons/timer.svg" alt=""><div><strong>Cook time</strong>15 Minutes</div></div>
+            <div class="fact"><img src="assets/icons/fork-knife.svg" alt="">Chicken</div>
+          </div>
+        </div>
+        <div class="round-actions">
+          <button type="button" id="print-recipe"><span><img src="assets/icons/printer.svg" alt=""></span>Print</button>
+          <button type="button" id="share-recipe"><span><img src="assets/icons/share.svg" alt=""></span><b class="fw-medium">Share</b></button>
+        </div>
+      </div>
+
+      <div class="row row-design">
+        <div class="col-lg-8">
+          <div class="video">
+            <img src="assets/images/recipe-video.jpg" alt="Bowl of green fried rice with asparagus and boiled eggs">
+            <button type="button" aria-label="Play video"><img src="assets/icons/play-video.svg" alt=""></button>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <aside class="nutrition">
+            <h2 class="title-sm">Nutrition Information</h2>
+            <dl>
+              <div><dt>Calories</dt><dd>219.9 kcal</dd></div>
+              <div><dt>Total Fat</dt><dd>10.7 g</dd></div>
+              <div><dt>Protein</dt><dd>7.9 g</dd></div>
+              <div><dt>Carbohydrate</dt><dd>22.3 g</dd></div>
+              <div><dt>Cholesterol</dt><dd>37.4 mg</dd></div>
+            </dl>
+            <p>adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </aside>
+        </div>
+      </div>
+      <p class="mt-5 pt-lg-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    </section>
+
+    <!-- ===== Ingredients, directions and sidebar ===== -->
+    <section class="container mt-5 pt-lg-4">
+      <div class="row row-design">
+        <div class="col-lg-8">
+          <h2 class="title-md mb-5">Ingredients</h2>
+          <h3 class="title-sm">For main dish</h3>
+          <ul class="check-list mb-5 pb-lg-3">
+            <li>
+              <input class="form-check-input" type="checkbox" id="main1" checked>
+              <label for="main1">Lorem ipsum dolor sit amet</label>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="main2">
+              <label for="main2">Lorem ipsum dolor sit amet</label>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="main3">
+              <label for="main3">Lorem ipsum dolor sit amet</label>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="main4">
+              <label for="main4">Lorem ipsum dolor sit amet</label>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="main5">
+              <label for="main5">Lorem ipsum dolor sit amet</label>
+            </li>
+          </ul>
+          <h3 class="title-sm">For the sauce</h3>
+          <ul class="check-list">
+            <li>
+              <input class="form-check-input" type="checkbox" id="sauce1">
+              <label for="sauce1">Lorem ipsum dolor sit amet</label>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="sauce2">
+              <label for="sauce2">Lorem ipsum dolor sit amet</label>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="sauce3">
+              <label for="sauce3">Lorem ipsum dolor sit amet</label>
+            </li>
+          </ul>
+
+          <h2 class="title-md mt-5 pt-lg-5 mb-4">Directions</h2>
+          <ol class="check-list steps">
+            <li>
+              <input class="form-check-input" type="checkbox" id="step1">
+              <div class="step-body">
+                <h3><label for="step1">1. Lorem ipsum dolor sit amet</label></h3>
+                <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+                <img src="assets/images/cooking.jpg" alt="Woman cooking at a kitchen stove" loading="lazy">
+                <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+              </div>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="step2">
+              <div class="step-body">
+                <h3><label for="step2">2. Lorem ipsum dolor sit amet</label></h3>
+                <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+              </div>
+            </li>
+            <li>
+              <input class="form-check-input" type="checkbox" id="step3">
+              <div class="step-body">
+                <h3><label for="step3">3. Lorem ipsum dolor sit amet</label></h3>
+                <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="col-lg-4">
+          <h2 class="title-md mb-4 fs-2">Other Recipe</h2>
+          <article class="mini-card">
+            <img src="assets/images/meatballs.jpg" alt="" loading="lazy">
+            <div>
+              <h3><a class="stretched-link" href="recipe-details.html">Chicken Meatball with Creamy Cheese Inside</a></h3>
+              <p>By Andreas Paula</p>
+            </div>
+          </article>
+          <article class="mini-card">
+            <img src="assets/images/bacon-pasta.jpg" alt="" loading="lazy">
+            <div>
+              <h3><a class="stretched-link" href="recipe-details.html">The Creamiest Creamy Chicken and Bacon Pasta</a></h3>
+              <p>By Andreas Paula</p>
+            </div>
+          </article>
+          <article class="mini-card">
+            <img src="assets/images/one-pot-chicken.jpg" alt="" loading="lazy">
+            <div>
+              <h3><a class="stretched-link" href="recipe-details.html">The Best Easy One Pot Chicken and Rice</a></h3>
+              <p>By Andreas Paula</p>
+            </div>
+          </article>
+          <div class="mt-5 pt-lg-4">
+            <a class="ad-card ad-card--side" href="index.html">
+              <span class="ad-title">Don’t forget to eat<br>healthy food</span>
+              <img src="assets/images/ad-salad.webp" alt="" loading="lazy">
+              <span class="ad-url">www.foodieland.com</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== Newsletter ===== -->
+    <section class="section container">
+      <div class="newsletter">
+        <h2 class="title-lg">Deliciousness to your inbox</h2>
+        <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+        <form novalidate data-success="Thank you! You are on the list." data-error="Please enter a valid email address.">
+          <div class="input-bar">
+            <input type="email" name="email" placeholder="Your email address..." aria-label="Email address" autocomplete="email" required>
+            <button class="btn btn-dark" type="submit">Subscribe</button>
+          </div>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Recommended recipes ===== -->
+    <section class="section container">
+      <h2 class="title-md text-center mb-5 pb-lg-4">You may like these recipe too</h2>
+      <div class="row row-design">
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/fruit-salad.jpg" alt="" loading="lazy">
+              <button class="like-btn is-liked" type="button" aria-pressed="true" aria-label="Save Mixed Tropical Fruit Salad with Superfood Boosts"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Mixed Tropical Fruit Salad with Superfood Boosts</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Healthy</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/wagyu-beef.jpg" alt="" loading="lazy">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Save Big and Juicy Wagyu Beef Cheeseburger"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Big and Juicy Wagyu Beef Cheeseburger</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Western</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/fried-rice.jpg" alt="" loading="lazy">
+              <button class="like-btn is-liked" type="button" aria-pressed="true" aria-label="Save Healthy Japanese Fried Rice with Asparagus"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Healthy Japanese Fried Rice with Asparagus</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Healthy</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/taco.jpg" alt="" loading="lazy">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Save Cauliflower Walnut Vegetarian Taco Meat"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Cauliflower Walnut Vegetarian Taco Meat</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Eastern</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html"><img src="assets/icons/logo.svg" alt="Foodieland" width="110" height="30"></a>
+          <p>Lorem ipsum dolor sit amet, consectetuipisicing elit,</p>
+        </div>
+        <ul class="footer-nav">
+          <li><a href="recipe-details.html">Recipes</a></li>
+          <li><a href="blog-list.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html#about">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2020 Flowbase. Powered by <a href="https://webflow.com/">Webflow</a></p>
+        <ul class="social" aria-label="Social media">
+          <li><a href="https://www.facebook.com/" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt=""></a></li>
+          <li><a href="https://twitter.com/" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt=""></a></li>
+          <li><a href="https://www.instagram.com/" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

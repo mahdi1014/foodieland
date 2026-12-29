@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us | Foodieland</title>
+  <meta name="description" content="Send a message to the Foodieland team.">
+
+  <!-- Fonts used in the design -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;family=Lobster&display=swap">
+
+  <!-- Bootstrap first, then our own styles -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="assets/icons/logo.svg" alt="Foodieland" width="110" height="30"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="recipe-details.html">Recipes</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog-list.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">About us</a></li>
+          </ul>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt=""></a></li>
+            <li><a href="https://twitter.com/" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt=""></a></li>
+            <li><a href="https://www.instagram.com/" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt=""></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Contact form ===== -->
+    <section class="page-top container">
+      <div class="row row-design">
+        <div class="col-lg-8 offset-lg-4"><h1 class="title-xl mb-4 pb-lg-3">Contact us</h1></div>
+        <div class="col-lg-4 d-none d-lg-block">
+          <div class="contact-photo"><img src="assets/images/contact-chef.webp" alt="Smiling chef giving a thumbs up"></div>
+        </div>
+        <div class="col-lg-8">
+          <form class="row contact-form" novalidate data-success="Thank you! We received your message." data-error="Please fill in the highlighted fields.">
+            <div class="col-md-6">
+              <label class="form-label" for="name">Name</label>
+              <input class="form-control" type="text" id="name" name="name" placeholder="Enter your name..." autocomplete="name" required>
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="email">Email address</label>
+              <input class="form-control" type="email" id="email" name="email" placeholder="Your email address..." autocomplete="email" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="subject">Subject</label>
+              <input class="form-control" type="text" id="subject" name="subject" placeholder="Enter subject..." required>
+              <div class="invalid-feedback">Please enter a subject.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="enquiry">Enquiry type</label>
+              <select class="form-select" id="enquiry" name="enquiry">
+                <option>Advertising</option>
+                <option>Recipes</option>
+                <option>General question</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="message">Messages</label>
+              <textarea class="form-control" id="message" name="message" placeholder="Enter your messages..." required></textarea>
+              <div class="invalid-feedback">Please enter a message.</div>
+            </div>
+            <div class="col-12 d-flex flex-wrap align-items-center gap-3 mt-5">
+              <button class="btn btn-dark" type="submit">Submit</button>
+              <p class="form-note" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Newsletter ===== -->
+    <section class="section container">
+      <div class="newsletter">
+        <h2 class="title-lg">Deliciousness to your inbox</h2>
+        <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+        <form novalidate data-success="Thank you! You are on the list." data-error="Please enter a valid email address.">
+          <div class="input-bar">
+            <input type="email" name="email" placeholder="Your email address..." aria-label="Email address" autocomplete="email" required>
+            <button class="btn btn-dark" type="submit">Subscribe</button>
+          </div>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Recommended recipes ===== -->
+    <section class="section container">
+      <h2 class="title-md text-center mb-5 pb-lg-4">Check out the delicious recipe</h2>
+      <div class="row row-design">
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/fruit-salad.jpg" alt="" loading="lazy">
+              <button class="like-btn is-liked" type="button" aria-pressed="true" aria-label="Save Mixed Tropical Fruit Salad with Superfood Boosts"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Mixed Tropical Fruit Salad with Superfood Boosts</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Healthy</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/wagyu-beef.jpg" alt="" loading="lazy">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Save Big and Juicy Wagyu Beef Cheeseburger"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Big and Juicy Wagyu Beef Cheeseburger</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Western</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/fried-rice.jpg" alt="" loading="lazy">
+              <button class="like-btn is-liked" type="button" aria-pressed="true" aria-label="Save Healthy Japanese Fried Rice with Asparagus"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Healthy Japanese Fried Rice with Asparagus</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Healthy</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-6 col-lg-3">
+          <article class="recipe-card">
+            <div class="recipe-photo">
+              <img src="assets/images/taco.jpg" alt="" loading="lazy">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Save Cauliflower Walnut Vegetarian Taco Meat"></button>
+            </div>
+            <h3><a class="stretched-link" href="recipe-details.html">Cauliflower Walnut Vegetarian Taco Meat</a></h3>
+            <ul class="meta">
+              <li><img src="assets/icons/timer.svg" alt="">30 Minutes</li>
+              <li><img src="assets/icons/fork-knife.svg" alt="">Eastern</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html"><img src="assets/icons/logo.svg" alt="Foodieland" width="110" height="30"></a>
+          <p>Lorem ipsum dolor sit amet, consectetuipisicing elit,</p>
+        </div>
+        <ul class="footer-nav">
+          <li><a href="recipe-details.html">Recipes</a></li>
+          <li><a href="blog-list.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html#about">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2020 Flowbase. Powered by <a href="https://webflow.com/">Webflow</a></p>
+        <ul class="social" aria-label="Social media">
+          <li><a href="https://www.facebook.com/" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt=""></a></li>
+          <li><a href="https://twitter.com/" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt=""></a></li>
+          <li><a href="https://www.instagram.com/" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
